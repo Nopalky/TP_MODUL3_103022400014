@@ -36,9 +36,13 @@
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\noval\\source\\repos\\TP_MODUL5_103022400014\\TP_MODUL5_103022400014\\Program.cs",
               "RelativeDocumentMoniker": "TP_MODUL5_103022400014\\Program.cs",
-              "ToolTip": "C:\\Users\\noval\\source\\repos\\TP_MODUL5_103022400014\\TP_MODUL5_103022400014\\Program.cs*",
-              "RelativeToolTip": "TP_MODUL5_103022400014\\Program.cs*",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBsAAAA5AAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\noval\\source\\repos\\TP_MODUL5_103022400014\\TP_MODUL5_103022400014\\Program.cs",
+              "RelativeToolTip": "TP_MODUL5_103022400014\\Program.cs",
+<<<<<<< HEAD
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAEAAAAAAAAAA==",
+=======
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+>>>>>>> generic-class
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-29T07:05:54.76Z",
               "EditorCaption": ""

@@ -1,4 +1,3 @@
-﻿
 class HaloGeneric
 {
     public static void Sapauser<Type>(Type X)
@@ -6,6 +5,7 @@ class HaloGeneric
         Console.WriteLine("Halo User: " + X);
     }
 }
+
 class DataGeneric<Type>
 {
     private Type data;
@@ -29,3 +29,5 @@ public class main
         dataInt.PrintData();
     }
 }
+
+    

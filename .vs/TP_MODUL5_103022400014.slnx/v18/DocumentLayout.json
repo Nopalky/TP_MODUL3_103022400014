@@ -24,12 +24,8 @@
         },
         {
           "DockedWidth": 315,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -38,10 +34,14 @@
               "RelativeDocumentMoniker": "TP_MODUL5_103022400014\\Program.cs",
               "ToolTip": "C:\\Users\\noval\\source\\repos\\TP_MODUL5_103022400014\\TP_MODUL5_103022400014\\Program.cs",
               "RelativeToolTip": "TP_MODUL5_103022400014\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwB4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-29T07:05:54.76Z",
+              "WhenOpened": "2026-03-29T08:29:18.29Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
             }
           ]
         }
